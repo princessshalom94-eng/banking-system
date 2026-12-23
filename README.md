@@ -12,5 +12,9 @@ A Python CLI banking system with signup, login, deposit, withdraw, transfer and 
 ## How to Run
 ```bash
 python3 main.py
-python3 -mpytest tests/
+```
 
+## Run Tests
+```bash
+python3 -m pytest tests/
+```
